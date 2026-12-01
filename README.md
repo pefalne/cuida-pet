@@ -57,7 +57,7 @@ Criar uma aplicação mobile que conecte tutores e clínicas veterinárias, perm
 
 1.  **Clone o repositório:**
     ```bash
-    git clone https://github.com/pedroalves-ads-uninassau/cuida-pet.git
+    git clone https://github.com/pefalne/cuida-pet.git
     ```
 2.  **Instale as dependências:**
     ```bash
@@ -86,9 +86,9 @@ Criar uma aplicação mobile que conecte tutores e clínicas veterinárias, perm
 
 ## 🔗 Links Importantes
 
-- **GitHub:** [Repositório Cuida Pet](http://github.com/pedroalves-ads-uninassau/cuida-pet)
+- **GitHub:** [Repositório Cuida Pet](https://github.com/pefalne/cuida-pet)
 - **Protótipo no Figma:** [Visualizar](https://www.figma.com/proto/EN3sk3hj8FlvtYPmqeGu8Y/Cuida-Pet---APP-MOBILE?node-id=0-1&t=YJtZDubDTFz4OdRe-1)
-- **Página do Projeto:** [GitHub Pages](https://pedroalves-ads-uninassau.github.io/cuida-pet/)
+- **Página do Projeto:** [GitHub Pages](https://pefalne.github.io/cuida-pet/)
 
 ---
 
